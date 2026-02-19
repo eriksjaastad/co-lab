@@ -1,0 +1,4 @@
+{
+    "start_cmd": "python3 app.py",
+    "healthcheck_url": "http://localhost:8080"
+}
